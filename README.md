@@ -1,5 +1,24 @@
 # APAI-Docker
 
+Verify docker is running with
+```sh
+sudo systemctl status docker
+```
+
+Build the image with
+```sh
+docker build -t apai-custom --file Dockerfile .
+# verify successful build
+docker images
+```
+
+Run binding to port 8888 for jupyterlab:
+```sh
+docker run -it apai-custom:latest -p 8888:8888
+```
+
+---
+
 This repository contains the basic configuration files to be used during the course of Architectures and Platforms for Artificial Intelligence.
 
 Prerequisites:
